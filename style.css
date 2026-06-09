@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container-5 {
+    width: 400px;
+    height: 700px;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+.image-5 {
+    width: 300px;
+    height: 250px;
+}
+
+.card-5 {
+    text-align: center;
+    font-family: Bree Serif;
+}
+
+.head-5 {
+    font-size: 27px;
+    color: #183b56;
+}
+
+.para-5 {
+    font-size: 12px;
+    color: #616e7c;
+}
+
+.image-6 {
+    width: 150px;
+    height: 100px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+
+
+
+
+
+
+
+
+.bg-container {
+    background-image: url(" https://d2clawv67efefq.cloudfront.net/ccbp-static-website/foodbg.png");
+    width: 400px;
+    height: 600px;
+    background-size: cover;
+}
+
+.bg-card {
+    background-color: #f6c56e;
+    padding: 30px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.head {
+    font-family: Bree Serif;
+}
+
+.para {
+    font-family: Roboto;
+}
+
+.bg-container-2 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/arvrbg.png");
+    width: 400px;
+    height: 650px;
+    background-size: cover;
+}
+
+.card-2 {
+    background-color: #ffffff;
+    width: 450px;
+    height: 200px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding: 20px;
+
+}
+
+.head-2 {
+    font-family: Bree Serif;
+    font-size: 28px;
+    color: #5752ab;
+}
+
+.para-3 {
+    font-family: Roboto;
+    color: #323f4b;
+    font-size: 17px;
+}
+
+.button-2 {
+    background-color: #5752ab;
+    color: #ffffff;
+    width: 130px;
+    margin-right: 70px;
+    margin-left: 10px;
+
+}
+
+.button-3 {
+    background-color: #ffffff;
+    color: #000000;
+    border-color: #171f46;
+    border-width: 2px;
+    border-style: solid;
+    width: 130px;
+    margin-left: 50px;
+}
+
+.bg-container-3 {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png");
+    width: 400px;
+    height: 650px;
+    background-size: cover;
+}
+
+.bg-card-3 {
+    background-color: #ffffff;
+    font-family: Roboto;
+    padding: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.head-3 {
+    color: #7b8794;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 3px;
+}
+
+.para-3 {
+    color: #323f4b;
+    font-weight: normal;
+
+}
+
+.para-3-1 {
+    color: #7b8794;
+    font-size: 12px;
+}
+
+.button-3-1 {
+    color: #ffffff;
+    background-color: #323f4b;
+    font-size: 10px;
+    font-family: Roboto;
+}
+
+.diwali-top-section {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/diwali-bg.png");
+    height: 30vh;
+    width: 400px;
+    background-size: cover;
+}
+
+.diwali-top-section-heading {
+    color: white;
+    font-family: "Caveat";
+    font-size: 36px;
+    width: 200px;
+    padding: 20px;
+}
+
+.diwali-bottom-section {
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 15px;
+    width: 400px;
+}
+
+.diwali-card-item {
+    text-align: center;
+    background-color: white;
+    width: 140px;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.diwali-card-image {
+    height: 64px;
+    width: 64px;
+}
+
+.diwali-card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.diwali-card-price {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 500;
+}
